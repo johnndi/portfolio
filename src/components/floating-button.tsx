@@ -1,3 +1,5 @@
+import { motion } from 'framer-motion';
+
 type TFloatingBtn = {
 	className?: string;
 	label: string;
@@ -6,12 +8,17 @@ type TFloatingBtn = {
 };
 export const FloatingButton = ({ label, className, href }: TFloatingBtn) => {
 	return (
-		<a
+		<motion.a
 			href={href}
 			className={`floating-btn ${className}`}
+			whileHover={{ scale: 1.05, y: -5 }}
+			whileTap={{ scale: 0.95 }}
+			initial={{ opacity: 0, y: 20 }}
+			animate={{ opacity: 1, y: 0 }}
+			transition={{ duration: 0.5, ease: 'easeOut' }}
 		>
 			<div>{label}</div>
 			<span></span>
-		</a>
+		</motion.a>
 	);
 };

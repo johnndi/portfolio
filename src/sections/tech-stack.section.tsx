@@ -1,11 +1,12 @@
-
-import {  DiPostgresql , DiMsqlServer,DiDocker } from 'react-icons/di';
-import {  FaNodeJs, FaReact } from 'react-icons/fa';
+import { BiNetworkChart } from 'react-icons/bi';
+import { DiDocker, DiMsqlServer, DiPostgresql } from 'react-icons/di';
+import { FaNodeJs, FaReact } from 'react-icons/fa';
 import {
 	SiExpress,
+	SiFigma,
 	SiMysql,
-	 SiFigma,
 	SiTailwindcss,
+	SiWireshark,
 } from 'react-icons/si';
 
 import { GlowBox } from '../components/glow-box';
@@ -15,7 +16,6 @@ const techs = [
 	{
 		heading: 'Core Stack I Work With',
 		items: [
-		
 			{
 				title: 'React JS',
 				icon: <FaReact color='rgb(97, 219, 251)' />,
@@ -26,8 +26,7 @@ const techs = [
 				icon: <FaNodeJs color='rgb(104, 160, 99)' />,
 				color: 'rgb(104, 160, 99)',
 			},
-		
-			
+
 			{
 				title: 'Express JS',
 				icon: <SiExpress color='rgba(255, 255, 255)' />,
@@ -40,16 +39,16 @@ const techs = [
 		items: [
 			{
 				title: 'figma',
-				icon: < SiFigma color='rgb(0, 127, 255)' />,
+				icon: <SiFigma color='rgb(0, 127, 255)' />,
 				color: 'rgb(0, 127, 255, 0.6)',
 			},
-			
+
 			{
 				title: 'Tailwind CSS',
 				icon: <SiTailwindcss color='rgb(6, 182, 212)' />,
 				color: 'rgb(6, 182, 212, 0.7)',
 			},
-			 {
+			{
 				title: 'dokcer',
 				icon: <DiDocker color='rgba(255, 255, 255)' />,
 				color: 'rgba(255, 255, 255, 0.4)',
@@ -67,13 +66,33 @@ const techs = [
 			},
 			{
 				title: 'postgreDB',
-				icon: <DiPostgresql  color='rgb(0, 237, 100)' />,
+				icon: <DiPostgresql color='rgb(0, 237, 100)' />,
 				color: 'rgb(0, 237, 100, 0.7)',
 			},
 			{
 				title: 'MySQL',
 				icon: <SiMysql color='rgb(0, 122, 158)' />,
 				color: 'rgb(0, 122, 158, 0.75)',
+			},
+		],
+	},
+	{
+		heading: 'Networking & Infrastructure',
+		items: [
+			{
+				title: 'Packet Analysis',
+				icon: <SiWireshark color='rgb(0, 153, 204)' />,
+				color: 'rgb(0, 153, 204, 0.6)',
+			},
+			{
+				title: 'Network Admin',
+				icon: <BiNetworkChart color='rgb(100, 200, 255)' />,
+				color: 'rgb(100, 200, 255, 0.6)',
+			},
+			{
+				title: 'IT Support',
+				icon: <div style={{ fontSize: '24px' }}>🔧</div>,
+				color: 'rgb(255, 180, 100, 0.6)',
 			},
 		],
 	},

@@ -27,7 +27,9 @@ export const InfoSection = () => {
 				text='john ndirangu'
 				className='name'
 			/>
-			<p>Full Stack Developer</p>
+			<h1 className='hero-headline'>
+				Bridging the Gap Between Robust Infrastructure and Scalable Software
+			</h1>
 			<FloatingButton
 				label='Tech'
 				className='sec'
