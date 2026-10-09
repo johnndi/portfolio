@@ -89,9 +89,9 @@ const timeline = [
 		title: 'Education',
 		items: [
 			{
-				title: 'Bachelor of Science in Computer technology (BSCT)',
+				title: 'Bachelor of Science in Computer technology (BSC CT)',
 				place: 'murang`a university of technology',
-				timePeriod: '2021 - Present',
+				timePeriod: '2021 - 2026',
 				description: '',
 			},
 		],
